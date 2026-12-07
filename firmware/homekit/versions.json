@@ -2,6 +2,21 @@
   "name": "Mitsubishi HomeKit Controller",
   "versions": [
     {
+      "version": "0.2.10-beta.1",
+      "date": "2026-12-07",
+      "release_url": "https://github.com/akifbayram/mitsubishi-cn105-homekit/releases/tag/v0.2.10-beta.1",
+      "builds": {
+        "m5atoms3-lite": {
+          "path": "archive/0.2.10-beta.1/m5atoms3-lite/firmware.bin",
+          "sha256": "04c88053151fc854a3539da5d641b2bce753cb303f365cf53b18a1626c713ab0"
+        },
+        "nanoc6": {
+          "path": "archive/0.2.10-beta.1/nanoc6/firmware.bin",
+          "sha256": "a6670420dc98a1bc9d0d44ec9af3eda15347dcbeecd83929009c385758e76d30"
+        }
+      }
+    },
+    {
       "version": "0.2.9",
       "date": "2026-11-24",
       "release_url": "https://github.com/akifbayram/mitsubishi-cn105-homekit/releases/tag/v0.2.9",
